@@ -1,0 +1,6 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1758036246321,408,GET example.com,200,OK,Thread Group 1-1,text,true,,1549,113,1,1,https://example.com/,405,0,302
+1758036246730,125,GET example.com,200,OK,Thread Group 1-1,text,true,,1549,113,1,1,https://example.com/,125,0,0
+1758036246856,151,GET example.com,200,OK,Thread Group 1-1,text,true,,1549,113,1,1,https://example.com/,151,0,0
+1758036247007,76,GET example.com,200,OK,Thread Group 1-1,text,true,,1549,113,1,1,https://example.com/,76,0,0
+1758036247084,96,GET example.com,200,OK,Thread Group 1-1,text,true,,1549,113,1,1,https://example.com/,96,0,0
